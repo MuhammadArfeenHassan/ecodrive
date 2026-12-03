@@ -1,0 +1,3 @@
+session,true_label,n_windows,n_rash_windows,rash_fraction,duration_s,decision,threshold,longest_run_s
+Day-4R,rash,150,25,0.16666666666666666,755.0,FLAG for coaching review,0.1,45.0
+Day-4S,safe,197,0,0.0,990.0,no action,0.1,0.0

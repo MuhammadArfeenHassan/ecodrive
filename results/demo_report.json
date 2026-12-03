@@ -1,0 +1,36 @@
+{
+  "holdout_day": 4,
+  "n_windows_total": 1809,
+  "n_windows_heldout": 347,
+  "model_size_mb": 0.3005199432373047,
+  "target_size_mb": 1.0,
+  "feature_ms_per_window": 0.7301999596541959,
+  "predict_ms_per_window": 0.01789445666664354,
+  "total_ms_per_window": 0.7480944163208395,
+  "target_latency_ms": 50.0,
+  "trips": [
+    {
+      "session": "Day-4R",
+      "true_label": "rash",
+      "n_windows": 150,
+      "n_rash_windows": 25,
+      "rash_fraction": 0.16666666666666666,
+      "duration_s": 755.0,
+      "decision": "FLAG for coaching review",
+      "threshold": 0.1,
+      "longest_run_s": 45.0
+    },
+    {
+      "session": "Day-4S",
+      "true_label": "safe",
+      "n_windows": 197,
+      "n_rash_windows": 0,
+      "rash_fraction": 0.0,
+      "duration_s": 990.0,
+      "decision": "no action",
+      "threshold": 0.1,
+      "longest_run_s": 0.0
+    }
+  ],
+  "trip_decisions_correct": 2
+}

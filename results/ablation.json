@@ -1,0 +1,26 @@
+{
+  "all_50_features": {
+    "macro_f1": 0.574,
+    "accuracy": 0.794,
+    "n_features": 50
+  },
+  "mag_mean_alone": {
+    "macro_f1": 0.537,
+    "accuracy": 0.782,
+    "n_features": 1
+  },
+  "mag_jerk_rms_alone": {
+    "macro_f1": 0.43,
+    "accuracy": 0.742,
+    "n_features": 1
+  },
+  "dynamics_only": {
+    "macro_f1": 0.454,
+    "accuracy": 0.738,
+    "n_features": 29
+  },
+  "majority_floor": {
+    "macro_f1": 0.444
+  },
+  "note": "dynamics_only excludes every mean/level feature. If the full set beats it by a wide margin, the model is separating sessions by a constant acceleration offset (phone mounting) rather than by driving dynamics."
+}
