@@ -1,0 +1,4 @@
+model,macro_f1,accuracy,mean_fold,fold_std
+gradient-boosted trees,0.906,0.927,0.821,0.22
+threshold baseline,0.602,0.618,0.553,0.359
+majority class,0.43,0.755,0.559,0.256

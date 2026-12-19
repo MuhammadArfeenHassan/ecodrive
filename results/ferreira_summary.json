@@ -1,0 +1,61 @@
+{
+  "dataset": "Ferreira et al. 2017 (driverBehaviorDataset)",
+  "window_s": 2.0,
+  "overlap": 0.5,
+  "rate_hz": 50.0,
+  "n_windows": 110,
+  "n_events": 64,
+  "n_trips": 4,
+  "n_aggressive_windows": 83,
+  "n_non_aggressive_windows": 27,
+  "majority_share": 0.755,
+  "models": [
+    {
+      "model": "gradient-boosted trees",
+      "macro_f1": 0.906,
+      "accuracy": 0.927,
+      "mean_fold": 0.821,
+      "fold_std": 0.22
+    },
+    {
+      "model": "threshold baseline",
+      "macro_f1": 0.602,
+      "accuracy": 0.618,
+      "mean_fold": 0.553,
+      "fold_std": 0.359
+    },
+    {
+      "model": "majority class",
+      "macro_f1": 0.43,
+      "accuracy": 0.755,
+      "mean_fold": 0.559,
+      "fold_std": 0.256
+    }
+  ],
+  "ablation": {
+    "all_50_features": {
+      "macro_f1": 0.906,
+      "accuracy": 0.927,
+      "n_features": 50
+    },
+    "mag_mean_alone": {
+      "macro_f1": 0.875,
+      "accuracy": 0.9,
+      "n_features": 1
+    },
+    "mag_jerk_rms_alone": {
+      "macro_f1": 0.502,
+      "accuracy": 0.645,
+      "n_features": 1
+    },
+    "dynamics_only": {
+      "macro_f1": 0.59,
+      "accuracy": 0.7,
+      "n_features": 29
+    },
+    "majority_floor": {
+      "macro_f1": 0.43,
+      "accuracy_share": 0.755
+    }
+  }
+}
