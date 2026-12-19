@@ -1,0 +1,3 @@
+class,precision,recall,f1,support (test windows)
+rash,0.463,0.188,0.267,362
+safe,0.823,0.945,0.88,1447

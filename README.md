@@ -92,6 +92,17 @@ Read both columns together. The model beats the floor on macro-F1 because it fin
 macro-F1 is 0.548 ± 0.171, below the majority class's, because **three of seven folds contain no
 rash windows at all**. Pooled is the meaningful figure.
 
+### Per class, with support
+
+| Class | Precision | Recall | F1 | Support (test windows) |
+|---|---|---|---|---|
+| rash | 0.463 | **0.188** | 0.267 | 362 |
+| safe | 0.823 | 0.945 | 0.880 | 1,447 |
+
+**Rash recall is 0.188** — the model finds fewer than one rash window in five, missing 294 of 362.
+Precision on rash is 0.463, so when it does fire it is wrong more often than not. Whatever
+usefulness the system has comes from aggregating these poor window decisions over a whole trip.
+
 ### Trip level
 
 | Flag threshold | Trips correct | Rash caught | Safe wrongly flagged |
@@ -185,6 +196,7 @@ pip install -r requirements.txt
 # unzip the Mendeley Day-* folders into data/ first — see DEMO.md
 
 python experiments/corrected_eval.py           # window-level and trip-level tables
+python experiments/per_class_eval.py           # per-class metrics and confusion matrix
 python experiments/ablation.py                 # the check that undermines the result
 python experiments/deploy_demo_corrected.py --holdout 4   # end-to-end demo, 2/2 correct
 ```
